@@ -14,7 +14,7 @@
 注意，本项目不进行security方面的集成，请自己写微服务（又不难）
 ### 配置功能
 * /config
-### 
+### 训练功能
 * /train/frontend
 用于进行lora训练的配置页面，可以用gradio但会臃肿
 * /train/asset
